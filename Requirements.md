@@ -21,6 +21,9 @@ We recommend users to look at the ESS customized Configuration Environment for t
 * Mercurial Repository : https://sourceforge.net/projects/etherlabmaster/
 * ESS customized Configuration Environment for Etherlab Master : https://github.com/icshwi/etherlabmaster
 
+### BIOS Setup
+One may disable the Secure Boot in the BIOS configuration if the installed ethercat master returns the following  error: `ERROR: could not insert 'ec_master': Required key not available`.
+
 
 
 
